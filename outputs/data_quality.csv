@@ -1,0 +1,13 @@
+check,value
+rows returned,8760
+hours expected for the period,8760
+duplicate timestamps,0
+missing hours,0
+pm2_5 nulls,0
+pm10 nulls,0
+temperature nulls,0
+negative pm2_5 values,0
+pm10 < pm2_5 hours (physically impossible),0
+hours in a >24h flat run (filled values),0
+temperature above 45 C,0
+temperature below 0 C,0

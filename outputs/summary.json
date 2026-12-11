@@ -1,0 +1,470 @@
+{
+  "generated_at": "2026-12-11 18:26:51",
+  "location": {
+    "name": "Cairo",
+    "lat": 30.0444,
+    "lon": 31.2357,
+    "timezone": "Africa/Cairo"
+  },
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "hours": 8760,
+    "days": 365
+  },
+  "kpis": {
+    "pm25_mean": 23.6,
+    "pm25_median": 21.0,
+    "pm25_max_daily": 68.1,
+    "pm25_max_hour": 97.7,
+    "pm10_mean": 40.1,
+    "days_above_who": 346,
+    "days_above_who_pct": 94.8,
+    "days_below_who": 19,
+    "worst_day": "2025-01-15",
+    "worst_day_pm25": 68.1,
+    "best_day": "2025-11-15",
+    "best_day_pm25": 11.0,
+    "tmean_year": 24.2,
+    "tmax_year": 44.4,
+    "tmax_date": "2025-08-14 14:00:00",
+    "days_35c_plus": 125,
+    "hot_and_dirty_days": 123,
+    "dust_days": 13,
+    "rain_mm": 14.2,
+    "wind_mean": 8.6,
+    "corr_pm25_wind": -0.42,
+    "peak_hour": 6,
+    "cleanest_hour": 16,
+    "peak_hour_pm25": 27.8,
+    "cleanest_hour_pm25": 17.5
+  },
+  "monthly": [
+    {
+      "month": "2025-01",
+      "pm25": 36.44,
+      "pm10": 49.1,
+      "tmean": 16.61,
+      "tmax": 24.3,
+      "wind": 7.12,
+      "rain": 3.7,
+      "days": 31,
+      "above": 31,
+      "hot": 0,
+      "hot_and_dirty": 0
+    },
+    {
+      "month": "2025-02",
+      "pm25": 24.47,
+      "pm10": 36.55,
+      "tmean": 14.98,
+      "tmax": 23.8,
+      "wind": 8.8,
+      "rain": 0.9,
+      "days": 28,
+      "above": 27,
+      "hot": 0,
+      "hot_and_dirty": 0
+    },
+    {
+      "month": "2025-03",
+      "pm25": 26.08,
+      "pm10": 45.25,
+      "tmean": 20.57,
+      "tmax": 36.2,
+      "wind": 8.77,
+      "rain": 1.9,
+      "days": 31,
+      "above": 29,
+      "hot": 3,
+      "hot_and_dirty": 3
+    },
+    {
+      "month": "2025-04",
+      "pm25": 23.11,
+      "pm10": 53.6,
+      "tmean": 23.21,
+      "tmax": 41.7,
+      "wind": 9.41,
+      "rain": 0.8,
+      "days": 30,
+      "above": 26,
+      "hot": 4,
+      "hot_and_dirty": 4
+    },
+    {
+      "month": "2025-05",
+      "pm25": 21.12,
+      "pm10": 43.6,
+      "tmean": 27.01,
+      "tmax": 43.5,
+      "wind": 9.75,
+      "rain": 2.1,
+      "days": 31,
+      "above": 29,
+      "hot": 12,
+      "hot_and_dirty": 12
+    },
+    {
+      "month": "2025-06",
+      "pm25": 20.39,
+      "pm10": 30.36,
+      "tmean": 29.55,
+      "tmax": 40.2,
+      "wind": 9.73,
+      "rain": 0.0,
+      "days": 30,
+      "above": 30,
+      "hot": 27,
+      "hot_and_dirty": 27
+    },
+    {
+      "month": "2025-07",
+      "pm25": 21.94,
+      "pm10": 33.92,
+      "tmean": 32.26,
+      "tmax": 43.4,
+      "wind": 8.54,
+      "rain": 0.0,
+      "days": 31,
+      "above": 29,
+      "hot": 31,
+      "hot_and_dirty": 29
+    },
+    {
+      "month": "2025-08",
+      "pm25": 20.3,
+      "pm10": 32.82,
+      "tmean": 31.79,
+      "tmax": 44.4,
+      "wind": 9.04,
+      "rain": 0.0,
+      "days": 31,
+      "above": 31,
+      "hot": 31,
+      "hot_and_dirty": 31
+    },
+    {
+      "month": "2025-09",
+      "pm25": 21.05,
+      "pm10": 32.69,
+      "tmean": 28.84,
+      "tmax": 39.4,
+      "wind": 8.64,
+      "rain": 0.0,
+      "days": 30,
+      "above": 29,
+      "hot": 16,
+      "hot_and_dirty": 16
+    },
+    {
+      "month": "2025-10",
+      "pm25": 19.43,
+      "pm10": 33.59,
+      "tmean": 25.52,
+      "tmax": 36.7,
+      "wind": 8.64,
+      "rain": 0.0,
+      "days": 31,
+      "above": 28,
+      "hot": 1,
+      "hot_and_dirty": 1
+    },
+    {
+      "month": "2025-11",
+      "pm25": 26.44,
+      "pm10": 46.86,
+      "tmean": 22.52,
+      "tmax": 34.3,
+      "wind": 6.97,
+      "rain": 3.9,
+      "days": 30,
+      "above": 28,
+      "hot": 0,
+      "hot_and_dirty": 0
+    },
+    {
+      "month": "2025-12",
+      "pm25": 22.3,
+      "pm10": 42.24,
+      "tmean": 17.18,
+      "tmax": 26.9,
+      "wind": 7.59,
+      "rain": 0.9,
+      "days": 31,
+      "above": 29,
+      "hot": 0,
+      "hot_and_dirty": 0
+    }
+  ],
+  "hourly": [
+    {
+      "hour": 0,
+      "pm25": 26.45,
+      "pm10": 42.18,
+      "wind": 8.15
+    },
+    {
+      "hour": 1,
+      "pm25": 26.47,
+      "pm10": 42.5,
+      "wind": 7.48
+    },
+    {
+      "hour": 2,
+      "pm25": 26.27,
+      "pm10": 42.72,
+      "wind": 6.91
+    },
+    {
+      "hour": 3,
+      "pm25": 26.72,
+      "pm10": 43.55,
+      "wind": 6.41
+    },
+    {
+      "hour": 4,
+      "pm25": 26.85,
+      "pm10": 44.29,
+      "wind": 6.04
+    },
+    {
+      "hour": 5,
+      "pm25": 27.37,
+      "pm10": 45.01,
+      "wind": 5.81
+    },
+    {
+      "hour": 6,
+      "pm25": 27.84,
+      "pm10": 45.38,
+      "wind": 5.78
+    },
+    {
+      "hour": 7,
+      "pm25": 27.26,
+      "pm10": 45.42,
+      "wind": 5.82
+    },
+    {
+      "hour": 8,
+      "pm25": 26.53,
+      "pm10": 44.88,
+      "wind": 5.92
+    },
+    {
+      "hour": 9,
+      "pm25": 24.58,
+      "pm10": 42.71,
+      "wind": 6.36
+    },
+    {
+      "hour": 10,
+      "pm25": 22.46,
+      "pm10": 40.22,
+      "wind": 7.26
+    },
+    {
+      "hour": 11,
+      "pm25": 20.85,
+      "pm10": 38.33,
+      "wind": 8.24
+    },
+    {
+      "hour": 12,
+      "pm25": 19.79,
+      "pm10": 37.49,
+      "wind": 8.94
+    },
+    {
+      "hour": 13,
+      "pm25": 19.0,
+      "pm10": 36.14,
+      "wind": 9.51
+    },
+    {
+      "hour": 14,
+      "pm25": 18.18,
+      "pm10": 34.72,
+      "wind": 10.07
+    },
+    {
+      "hour": 15,
+      "pm25": 17.57,
+      "pm10": 33.64,
+      "wind": 10.47
+    },
+    {
+      "hour": 16,
+      "pm25": 17.45,
+      "pm10": 33.42,
+      "wind": 10.94
+    },
+    {
+      "hour": 17,
+      "pm25": 18.77,
+      "pm10": 34.48,
+      "wind": 10.89
+    },
+    {
+      "hour": 18,
+      "pm25": 21.41,
+      "pm10": 36.44,
+      "wind": 10.7
+    },
+    {
+      "hour": 19,
+      "pm25": 23.7,
+      "pm10": 38.51,
+      "wind": 11.35
+    },
+    {
+      "hour": 20,
+      "pm25": 24.44,
+      "pm10": 38.92,
+      "wind": 12.12
+    },
+    {
+      "hour": 21,
+      "pm25": 24.73,
+      "pm10": 39.33,
+      "wind": 11.42
+    },
+    {
+      "hour": 22,
+      "pm25": 25.48,
+      "pm10": 40.28,
+      "wind": 10.26
+    },
+    {
+      "hour": 23,
+      "pm25": 26.04,
+      "pm10": 41.06,
+      "wind": 9.09
+    }
+  ],
+  "worst_days": [
+    {
+      "date": "2025-01-15",
+      "pm25": 68.1,
+      "pm10": 83.9,
+      "tmean": 16.6,
+      "tmax": 22.1,
+      "wind": 5.1,
+      "above_who": true,
+      "hot": false,
+      "hot_and_dirty": false,
+      "dusty": false,
+      "month": "2025-01"
+    },
+    {
+      "date": "2025-01-14",
+      "pm25": 56.6,
+      "pm10": 70.4,
+      "tmean": 16.7,
+      "tmax": 24.1,
+      "wind": 3.0,
+      "above_who": true,
+      "hot": false,
+      "hot_and_dirty": false,
+      "dusty": false,
+      "month": "2025-01"
+    },
+    {
+      "date": "2025-11-20",
+      "pm25": 56.5,
+      "pm10": 102.9,
+      "tmean": 22.0,
+      "tmax": 30.0,
+      "wind": 3.7,
+      "above_who": true,
+      "hot": false,
+      "hot_and_dirty": false,
+      "dusty": false,
+      "month": "2025-11"
+    },
+    {
+      "date": "2025-01-20",
+      "pm25": 53.9,
+      "pm10": 73.2,
+      "tmean": 17.1,
+      "tmax": 23.2,
+      "wind": 5.0,
+      "above_who": true,
+      "hot": false,
+      "hot_and_dirty": false,
+      "dusty": false,
+      "month": "2025-01"
+    },
+    {
+      "date": "2025-01-27",
+      "pm25": 51.2,
+      "pm10": 64.3,
+      "tmean": 16.5,
+      "tmax": 22.1,
+      "wind": 6.0,
+      "above_who": true,
+      "hot": false,
+      "hot_and_dirty": false,
+      "dusty": false,
+      "month": "2025-01"
+    }
+  ],
+  "data_quality": [
+    {
+      "check": "rows returned",
+      "value": 8760
+    },
+    {
+      "check": "hours expected for the period",
+      "value": 8760
+    },
+    {
+      "check": "duplicate timestamps",
+      "value": 0
+    },
+    {
+      "check": "missing hours",
+      "value": 0
+    },
+    {
+      "check": "pm2_5 nulls",
+      "value": 0
+    },
+    {
+      "check": "pm10 nulls",
+      "value": 0
+    },
+    {
+      "check": "temperature nulls",
+      "value": 0
+    },
+    {
+      "check": "negative pm2_5 values",
+      "value": 0
+    },
+    {
+      "check": "pm10 < pm2_5 hours (physically impossible)",
+      "value": 0
+    },
+    {
+      "check": "hours in a >24h flat run (filled values)",
+      "value": 0
+    },
+    {
+      "check": "temperature above 45 C",
+      "value": 0
+    },
+    {
+      "check": "temperature below 0 C",
+      "value": 0
+    }
+  ],
+  "missing_hours": [],
+  "runtime_seconds": 0.1,
+  "sources": {
+    "air_quality": "Open-Meteo Air Quality API (CAMS global atmospheric composition)",
+    "weather": "Open-Meteo Historical Weather API (ERA5 reanalysis, ECMWF/Copernicus)",
+    "licence": "CC BY 4.0, https://open-meteo.com/en/license"
+  }
+}
