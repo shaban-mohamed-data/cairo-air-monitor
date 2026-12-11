@@ -1,0 +1,3 @@
+outputs/report.html linguist-generated=true
+data/raw/*.json linguist-detectable=false
+outputs/*.csv linguist-detectable=false
