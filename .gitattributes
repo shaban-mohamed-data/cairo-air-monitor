@@ -1,3 +1,4 @@
-outputs/report.html linguist-generated=true
-data/raw/*.json linguist-detectable=false
-outputs/*.csv linguist-detectable=false
+outputs/report.html -linguist-detectable
+data/raw/*.json -linguist-detectable
+outputs/*.csv -linguist-detectable
+*.py linguist-detectable
